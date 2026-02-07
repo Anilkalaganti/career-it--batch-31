@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>About</title>
+{% load static %}
+<link href="https://cdn.jsdelivr.net/npm/tailwindcss@3.3.2/dist/tailwind.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+</head>
+<body class="bg-gray-100 font-sans">
+
+<nav class="bg-white shadow p-4 flex justify-center space-x-8">
+  <a href="{% url 'home' %}" class="text-gray-700 hover:text-blue-500 font-semibold">Home</a>
+  <a href="{% url 'about' %}" class="text-gray-700 hover:text-blue-500 font-semibold">About</a>
+  <a href="{% url 'contact' %}" class="text-gray-700 hover:text-blue-500 font-semibold">Contact</a>
+</nav>
+
+<section class="text-center mt-16" data-aos="fade-right">
+<h1 class="text-5xl font-bold text-blue-600 mb-4">About Us</h1>
+<p class="text-gray-700 text-lg max-w-xl mx-auto">This is the About page. Here you can describe your website or business.</p>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init({duration:1000,once:true});
+</script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registrations</title>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <form class="form">
+        <!-- Name -->
+        <label for="name">Name</label>
+        <input 
+            type="text" 
+            id="name" 
+            required 
+            minlength="3"
+            placeholder="Enter your name"
+        >
+        <br><br>
+
+        <!-- Email -->
+        <label for="email">Email</label>
+        <input 
+            type="email" 
+            id="email" 
+            required
+            placeholder="Enter your email"
+        >
+        <br><br>
+
+        <!-- Skills -->
+        <label>Skills</label><br>
+
+        <input type="checkbox" id="html" required>
+        <label for="html">HTML</label><br>
+
+        <input type="checkbox" id="css">
+        <label for="css">CSS</label><br><br>
+
+        <!-- Submit -->
+        <input type="submit" value="Register">
+    </form>
+</body>
+</html>

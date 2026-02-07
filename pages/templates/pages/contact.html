@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Contact</title>
+{% load static %}
+<link href="https://cdn.jsdelivr.net/npm/tailwindcss@3.3.2/dist/tailwind.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+</head>
+<body class="bg-gray-100 font-sans">
+
+<nav class="bg-white shadow p-4 flex justify-center space-x-8">
+  <a href="{% url 'home' %}" class="text-gray-700 hover:text-blue-500 font-semibold">Home</a>
+  <a href="{% url 'about' %}" class="text-gray-700 hover:text-blue-500 font-semibold">About</a>
+  <a href="{% url 'contact' %}" class="text-gray-700 hover:text-blue-500 font-semibold">Contact</a>
+</nav>
+
+<section class="flex justify-center mt-16" data-aos="fade-up">
+<div class="bg-white shadow-lg rounded-lg p-8 w-96">
+<h1 class="text-3xl font-bold text-blue-500 mb-4">Contact Us</h1>
+<form method="POST" action="{% url 'contact' %}">
+{% csrf_token %}
+<label>Name:</label><br>
+<input type="text" name="name" required class="border p-2 rounded w-full mb-3"><br>
+<label>Email:</label><br>
+<input type="email" name="email" required class="border p-2 rounded w-full mb-3"><br>
+<label>Message:</label><br>
+<textarea name="message" rows="5" required class="border p-2 rounded w-full mb-3"></textarea><br>
+<button type="submit" class="bg-blue-500 text-white px-6 py-2 rounded hover:bg-blue-600 transition-all duration-300 shadow-lg">Send</button>
+</form>
+</div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init({duration:1000,once:true});
+</script>
+</body>
+</html>
